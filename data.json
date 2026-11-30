@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-11-30T11:09:00",
+ "nacteno": "2026-11-30T12:09:00",
  "stav": "Teď se učí: Weekend activities",
  "jednotka": 2,
  "jednotek": 10,
@@ -7,11 +7,6 @@
  "slovicek": 687,
  "ukoly": 25,
  "lekce": [
-  [
-   "2026-11-30",
-   "11:30",
-   "Princess Ev"
-  ],
   [
    "2026-12-01",
    "08:30",
@@ -289,6 +284,56 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-11-30",
+   "od": "11:30",
+   "ucitel": "Princess Ev",
+   "tema": "Magic Academy 6: Ludo jde do kina – gramatika „be going to“",
+   "cz": "Princess Ev žákyni chválí, že od začátku hodiny pěkně poslouchala. Učily se slovíčka o víkendových aktivitách, pomocí příslovcí četnosti (always, often…) říkala, jak často co dělá, a procvičovaly rozdíl mezi minulostí, přítomností a budoucností. Hlavně tvořila kladné i záporné věty a otázky s „going to“ o svých plánech. Povídaly si o kempování, výtvarce, hudbě a hrály dialogy.",
+   "doporuceni": "Ještě trénovat „going to“: před ním vždy am / is / are a za ním činnost. Mluvit o víkendových plánech celými větami a příklady číst nahlas, např. „I am going to ride my bike.“, „She is going to visit her friend.“, „We are going to go camping.“, „He is not going to play football.“, „Are you going to listen to music?“",
+   "slova": [
+    [
+     "I am going to …",
+     "chystám se …, budu …"
+    ],
+    [
+     "weekend activities",
+     "víkendové aktivity"
+    ],
+    [
+     "go camping",
+     "jet kempovat / stanovat"
+    ],
+    [
+     "ride a bike",
+     "jezdit na kole"
+    ],
+    [
+     "visit a friend",
+     "navštívit kamaráda"
+    ],
+    [
+     "arts and crafts",
+     "výtvarka a ruční práce"
+    ],
+    [
+     "always",
+     "vždy"
+    ],
+    [
+     "often",
+     "často"
+    ],
+    [
+     "sometimes",
+     "někdy"
+    ],
+    [
+     "never",
+     "nikdy"
+    ]
+   ]
+  },
   {
    "datum": "2026-11-27",
    "od": "09:30",
