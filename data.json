@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-11-30T15:56:00",
+ "nacteno": "2026-12-01T08:11:00",
  "stav": "Teď se učí: Weekend activities",
  "jednotka": 2,
  "jednotek": 10,
@@ -331,6 +331,52 @@
     [
      "never",
      "nikdy"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-11-30",
+   "od": "10:30",
+   "ucitel": "Betty B",
+   "tema": "Magic Academy 5: Kouzelný krystal – víkendové aktivity",
+   "cz": "Betty B žákyni chválí za skvělou práci. Učily se slovíčka o víkendových aktivitách (jít do kina, sportovat, jít ven s kamarády, jít na procházku, zůstat doma, zůstat v posteli, číst knihu, jít do parku), správné předložky v těchto spojeních a mluvily o víkendu s příslovci četnosti. Žákyně četla text o Astrově víkendu a odpovídala na otázky.",
+   "doporuceni": "Příště budou pokračovat ve víkendových aktivitách s always / usually / sometimes / never a tvořit věty jako „On Saturdays, I always visit my grandparents and usually play soccer in the park.“, „We sometimes eat delicious ice cream after lunch.“, „I never wake up early on Sunday morning.“ Procvičovat mluvení nahlas – přesně, plynule a sebevědomě.",
+   "slova": [
+    [
+     "go to the cinema",
+     "jít do kina"
+    ],
+    [
+     "do sports",
+     "sportovat"
+    ],
+    [
+     "go out with friends",
+     "jít ven s kamarády"
+    ],
+    [
+     "go for a walk",
+     "jít na procházku"
+    ],
+    [
+     "stay at home",
+     "zůstat doma"
+    ],
+    [
+     "stay in bed",
+     "zůstat v posteli"
+    ],
+    [
+     "read a book",
+     "číst knihu"
+    ],
+    [
+     "go to the park",
+     "jít do parku"
+    ],
+    [
+     "usually",
+     "obvykle"
     ]
    ]
   },
