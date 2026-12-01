@@ -1,11 +1,11 @@
 {
- "nacteno": "2026-12-01T08:39:00",
+ "nacteno": "2026-12-01T09:09:00",
  "stav": "Teď se učí: Weekend activities",
  "jednotka": 2,
  "jednotek": 10,
  "dalsi": "Planets and space",
  "slovicek": 687,
- "ukoly": 0,
+ "ukoly": 25,
  "lekce": [
   [
    "2026-12-01",
@@ -284,6 +284,52 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-01",
+   "od": "08:30",
+   "ucitel": "Roxy R",
+   "tema": "Magic Academy 7: Kouzelné mince – výrazy pro budoucnost a slova pořadí",
+   "cz": "Roxy R je na žákyni moc pyšná. Učily se výrazy pro budoucnost (today, tomorrow, the day after tomorrow, next week, next year, in 2030) a slova pro pořadí událostí. Žákyně tvořila věty s „going to“ o víkendových plánech, vyprávěla, co dělala během týdne, popisovala obrázky ve správném pořadí a hrála dialogy. Roxy píše, že si Žákyně u ní hezky zvyká; povídaly si i o Vánocích a příště jí ukáže svůj velký stromeček.",
+   "doporuceni": "Dál procvičovat „going to“ u víkendových plánů a budoucích činností. Popisovat události ve správném pořadí pomocí slov first, then, next, after that, finally. Zopakovat výrazy pro přítomnost a budoucnost a trénovat mluvení v rozhovorech.",
+   "slova": [
+    [
+     "tomorrow",
+     "zítra"
+    ],
+    [
+     "the day after tomorrow",
+     "pozítří"
+    ],
+    [
+     "next week",
+     "příští týden"
+    ],
+    [
+     "next year",
+     "příští rok"
+    ],
+    [
+     "first",
+     "nejdřív"
+    ],
+    [
+     "then",
+     "potom"
+    ],
+    [
+     "next",
+     "dále, další"
+    ],
+    [
+     "after that",
+     "poté"
+    ],
+    [
+     "finally",
+     "nakonec"
+    ]
+   ]
+  },
   {
    "datum": "2026-11-30",
    "od": "11:30",
