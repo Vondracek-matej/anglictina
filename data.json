@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-04T13:30:32",
+ "nacteno": "2026-12-04T14:04:58",
  "stav": "Teď se učí: Weekend activities",
  "jednotka": 2,
  "jednotek": 10,
@@ -259,6 +259,40 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-04",
+   "od": "10:00",
+   "ucitel": "Sandy",
+   "tema": "Magic Academy – čtení: krátké a dlouhé „a“",
+   "cz": "Sandy chválí žákyni: rozlišovala krátké „a“ a dlouhé „a_e“, četla texty sebejistě, doplňovala chybějící písmena, zvládla jazykolam a odpovídala na otázky o Sally.",
+   "doporuceni": "Procvičovat jazykolamy nahlas: „A fat cat sat on a mat.“, „Sam has a black hat and a red bag.“, „Jake made a cake for Kate.“, „A brave snake came to the lake.“ Trénovat výslovnost krátkého „a“ a dlouhého „a_e“.",
+   "slova": [
+    [
+     "cat",
+     "kočka"
+    ],
+    [
+     "mat",
+     "rohožka"
+    ],
+    [
+     "cake",
+     "dort"
+    ],
+    [
+     "snake",
+     "had"
+    ],
+    [
+     "lake",
+     "jezero"
+    ],
+    [
+     "hat",
+     "klobouk"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-03",
    "od": "08:00",
