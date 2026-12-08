@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-07T09:22:25",
+ "nacteno": "2026-12-08T10:59:02",
  "stav": "Teď se učí: Weekend activities",
  "jednotka": 2,
  "jednotek": 10,
@@ -7,16 +7,6 @@
  "slovicek": 687,
  "ukoly": 25,
  "lekce": [
-  [
-   "2026-12-08",
-   "08:30",
-   "Roxy R"
-  ],
-  [
-   "2026-12-08",
-   "10:00",
-   "Roxy R"
-  ],
   [
    "2026-12-09",
    "12:30",
@@ -249,6 +239,82 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-08",
+   "od": "08:30",
+   "ucitel": "Roxy R",
+   "tema": "Magic Academy – opakování: plány, „be going to“, příslovce četnosti",
+   "cz": "Roxy R žákyni chválí: mluvila o svých plánech do budoucna, používala „be going to“ a slova pro pořadí, rozlišovala minulost, přítomnost a budoucnost a povídala o víkendových aktivitách s příslovci četnosti.",
+   "doporuceni": "Dál procvičovat „to be going to“ u svých plánů i plánů druhých, věty se slovy first, then, next v pořadí a příslovce četnosti (always, usually, sometimes, rarely, never). Opakovat víkendové aktivity: go to the cinema, stay in bed, go for a walk, read a book, walk the dog.",
+   "slova": [
+    [
+     "go to the cinema",
+     "jít do kina"
+    ],
+    [
+     "go to the park",
+     "jít do parku"
+    ],
+    [
+     "stay in bed",
+     "zůstat v posteli"
+    ],
+    [
+     "stay at home",
+     "zůstat doma"
+    ],
+    [
+     "go for a walk",
+     "jít na procházku"
+    ],
+    [
+     "go out with friends",
+     "jít ven s kamarády"
+    ],
+    [
+     "read a book",
+     "číst knihu"
+    ],
+    [
+     "do sports",
+     "sportovat"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-12-07",
+   "od": "11:30",
+   "ucitel": "Princess Ev",
+   "tema": "Magic Academy – oblečení, školní předměty, přítomný prostý a průběhový čas",
+   "cz": "Princess Ev žákyni chválí za skvělou energii. Opakovaly oblečení, co nosíme v různých ročních obdobích, a co má Žákyně na sobě dnes, a řekla, které školní předměty ji baví.",
+   "doporuceni": "Procvičit přítomný prostý (I wear jeans.) pro to, co nosím obvykle, a průběhový (I am wearing jeans.) pro to, co mám na sobě teď. Podívat se na své oblečení a říct obě věty.",
+   "slova": [
+    [
+     "coat",
+     "kabát"
+    ],
+    [
+     "T-shirt",
+     "tričko"
+    ],
+    [
+     "swimsuit",
+     "plavky"
+    ],
+    [
+     "sandals",
+     "sandály"
+    ],
+    [
+     "scarf",
+     "šála"
+    ],
+    [
+     "gloves",
+     "rukavice"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-04",
    "od": "10:00",
