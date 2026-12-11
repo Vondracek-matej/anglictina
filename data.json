@@ -1,17 +1,12 @@
 {
- "nacteno": "2026-12-08T10:59:02",
- "stav": "Teď se učí: Weekend activities",
- "jednotka": 2,
+ "nacteno": "2026-12-11T16:24:20",
+ "stav": "Teď se učí: Planets and space",
+ "jednotka": 3,
  "jednotek": 10,
- "dalsi": "Planets and space",
- "slovicek": 687,
+ "dalsi": "Comparing animals",
+ "slovicek": 686,
  "ukoly": 25,
  "lekce": [
-  [
-   "2026-12-11",
-   "10:30",
-   "Roxy R"
-  ],
   [
    "2026-12-14",
    "11:30",
@@ -19,13 +14,23 @@
   ],
   [
    "2026-12-15",
+   "09:00",
+   "Monja"
+  ],
+  [
+   "2026-12-15",
    "10:30",
-   "Tali"
+   "Daniela F"
+  ],
+  [
+   "2026-12-16",
+   "10:30",
+   "Marli"
   ],
   [
    "2026-12-17",
-   "10:30",
-   "Tali"
+   "09:30",
+   "Marli"
   ],
   [
    "2026-12-18",
@@ -58,44 +63,9 @@
    "Sav"
   ],
   [
-   "2027-01-05",
-   "10:30",
-   "Tali"
-  ],
-  [
-   "2027-01-06",
-   "11:30",
-   "Tali"
-  ],
-  [
-   "2027-01-07",
-   "10:30",
-   "Tali"
-  ],
-  [
    "2027-01-08",
    "11:00",
    "Sav"
-  ],
-  [
-   "2027-01-11",
-   "10:30",
-   "Betty B"
-  ],
-  [
-   "2027-01-12",
-   "08:30",
-   "Roxy R"
-  ],
-  [
-   "2027-01-13",
-   "11:30",
-   "Tali"
-  ],
-  [
-   "2027-01-14",
-   "10:30",
-   "Tali"
   ],
   [
    "2027-01-15",
@@ -103,39 +73,9 @@
    "Sav"
   ],
   [
-   "2027-01-18",
-   "13:30",
-   "Roxy R"
-  ],
-  [
-   "2027-01-19",
-   "08:30",
-   "Roxy R"
-  ],
-  [
-   "2027-01-20",
-   "10:30",
-   "Betty B"
-  ],
-  [
    "2027-01-21",
    "09:00",
    "Margs"
-  ],
-  [
-   "2027-01-22",
-   "12:00",
-   "Roxy R"
-  ],
-  [
-   "2027-01-25",
-   "10:30",
-   "Betty B"
-  ],
-  [
-   "2027-01-26",
-   "08:30",
-   "Roxy R"
   ],
   [
    "2027-01-27",
@@ -146,11 +86,6 @@
    "2027-01-28",
    "09:00",
    "Margs"
-  ],
-  [
-   "2027-01-29",
-   "12:00",
-   "Roxy R"
   ],
   [
    "2027-02-01",
@@ -178,44 +113,9 @@
    "Margs"
   ],
   [
-   "2027-02-08",
-   "13:30",
-   "Roxy R"
-  ],
-  [
-   "2027-02-09",
-   "08:30",
-   "Roxy R"
-  ],
-  [
    "2027-02-10",
    "11:00",
    "Sav"
-  ],
-  [
-   "2027-02-11",
-   "10:30",
-   "Tali"
-  ],
-  [
-   "2027-02-12",
-   "12:00",
-   "Roxy R"
-  ],
-  [
-   "2027-02-15",
-   "11:00",
-   "Betty B"
-  ],
-  [
-   "2027-02-16",
-   "08:30",
-   "Roxy R"
-  ],
-  [
-   "2027-02-17",
-   "10:30",
-   "Betty B"
   ],
   [
    "2027-02-18",
@@ -226,14 +126,69 @@
    "2027-02-19",
    "10:30",
    "Margs"
-  ],
-  [
-   "2027-02-22",
-   "11:00",
-   "Betty B"
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-11",
+   "od": "10:30",
+   "ucitel": "Roxy R",
+   "tema": "Magic Academy Quest 3: Dr Nightwing’s Desk",
+   "cz": "Skvělá práce! Žákyně procvičovala 2. a 3. stupeň přídavných jmen (bigger, the biggest), čtení slov s krátkým „i“ a dlouhým „i_e“ a nová přídavná jména (interesting, beautiful, boring…). Žákyně byla na cestě na Slovensko, spojení z auta v půlce lekce spadlo, ale víc než polovinu stihly. Byla to poslední lekce s Roxy v tomto roce – přeje krásné Vánoce a těší se na žákyni v lednu.",
+   "doporuceni": "Procvičovat rozhovory, aby mluvila jistěji, a porovnávat věci pomocí 2. a 3. stupně přídavných jmen.",
+   "slova": [
+    [
+     "interesting",
+     "zajímavý"
+    ],
+    [
+     "beautiful",
+     "krásný"
+    ],
+    [
+     "boring",
+     "nudný"
+    ],
+    [
+     "disgusting",
+     "nechutný"
+    ],
+    [
+     "the biggest",
+     "největší"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-12-09",
+   "od": "12:30",
+   "ucitel": "Sandy",
+   "tema": "Magic Academy Quest 1: At The Observatory",
+   "cz": "Výborně! Žákyně se naučila názvy planet, zopakovala přídavná jména (hot, cold, big, small), naučila se „far from / close to“ (daleko od / blízko k) a porovnávala planety (bigger, hotter, colder). Pěkně hrála i scénky.",
+   "doporuceni": "Odpovídat celými větami, např. „Jupiter is far from the sun.“, „Mercury is hotter than Neptune.“",
+   "slova": [
+    [
+     "planet",
+     "planeta"
+    ],
+    [
+     "far from",
+     "daleko od"
+    ],
+    [
+     "close to",
+     "blízko k"
+    ],
+    [
+     "bigger than",
+     "větší než"
+    ],
+    [
+     "hotter than",
+     "teplejší než"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-08",
    "od": "08:30",
