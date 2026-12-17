@@ -1,16 +1,16 @@
 {
- "nacteno": "2026-12-11T16:24:20",
- "stav": "Teď se učí: Planets and space",
- "jednotka": 3,
+ "nacteno": "2026-12-17T08:55:25",
+ "stav": "Teď se učí: Comparing animals",
+ "jednotka": 4,
  "jednotek": 10,
- "dalsi": "Comparing animals",
+ "dalsi": "Food, let’s go shopping",
  "slovicek": 686,
  "ukoly": 25,
  "lekce": [
   [
    "2026-12-17",
    "09:30",
-   "Marli"
+   "Elicia"
   ],
   [
    "2026-12-18",
@@ -19,8 +19,8 @@
   ],
   [
    "2026-12-20",
-   "09:30",
-   "Betty B"
+   "13:00",
+   "Jade B"
   ],
   [
    "2026-12-21",
@@ -109,6 +109,36 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-16",
+   "od": "11:30",
+   "ucitel": "Sav",
+   "tema": "Magic Academy Unit Review: Chapter 2",
+   "cz": "Žákyně byla skvělá! Mluvila sebevědomě a s nadšením. Opakovala zvířata (ptáci, netopýři, koně, klokani, včely, lvi, žraloci, tučňáci, želvy, velryby), příslovce k pohybu zvířat, spojku „but“, 2. a 3. stupeň přídavných jmen (bigger than, the fastest, the most beautiful), planety a řadové číslovky u pater (first floor, second floor).",
+   "doporuceni": "Doma porovnávat oblíbená zvířata („An elephant is bigger than a horse.“, „A cheetah is the fastest land animal.“) a popisovat pohyb příslovci („The turtle walks slowly.“). Číst slova s i, i_e, e, ea, ee a hlídat krátké a dlouhé samohlásky.",
+   "slova": [
+    [
+     "slowly",
+     "pomalu"
+    ],
+    [
+     "loudly",
+     "hlasitě"
+    ],
+    [
+     "the fastest",
+     "nejrychlejší"
+    ],
+    [
+     "the most beautiful",
+     "nejkrásnější"
+    ],
+    [
+     "first floor",
+     "první patro"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-11",
    "od": "10:30",
