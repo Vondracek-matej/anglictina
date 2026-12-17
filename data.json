@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-17T11:59:13",
+ "nacteno": "2026-12-17T19:46:38",
  "stav": "Teď se učí: Comparing animals",
  "jednotka": 4,
  "jednotek": 10,
@@ -19,18 +19,8 @@
   ],
   [
    "2026-12-21",
-   "10:00",
-   "Betty B"
-  ],
-  [
-   "2026-12-21",
-   "11:30",
-   "Sav"
-  ],
-  [
-   "2026-12-22",
-   "11:00",
-   "Sav"
+   "09:30",
+   "Meg L"
   ],
   [
    "2027-01-04",
@@ -104,6 +94,36 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-17",
+   "od": "09:30",
+   "ucitel": "Elicia",
+   "tema": "Magic Academy Extra Speaking Practice Unit 3 – porovnávání (2. a 3. stupeň přídavných jmen)",
+   "cz": "Učitelka byla nadšená z žákyně zápalu: chtěla se učit, rychle se zapojovala a byla krásně soustředěná. Procvičila 2. a 3. stupeň přídavných jmen (beautiful, boring, interesting), říkala svůj názor na jídlo a dárky, porovnávala školní předměty a zopakovala řadové číslovky 1st–9th. Má se nebát zkoušet a dělat chyby.",
+   "doporuceni": "Zopakovat přídavná jména z lekce a říkat názor celou větou: I think pizza is the best food. / English is the most interesting subject. / Maths is more difficult than English. Při porovnání dvou věcí „than“, u nej… „the most“.",
+   "slova": [
+    [
+     "comparative",
+     "2. stupeň (větší, lepší)"
+    ],
+    [
+     "superlative",
+     "3. stupeň (největší, nejlepší)"
+    ],
+    [
+     "ordinal numbers",
+     "řadové číslovky (první, druhý…)"
+    ],
+    [
+     "the most interesting",
+     "nejzajímavější"
+    ],
+    [
+     "more difficult than",
+     "těžší než"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-16",
    "od": "11:30",
