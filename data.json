@@ -1,20 +1,15 @@
 {
- "nacteno": "2026-12-17T19:57:24",
- "stav": "Teď se učí: Comparing animals",
- "jednotka": 4,
+ "nacteno": "2026-12-23T10:52:32",
+ "stav": "Teď se učí: Food, let’s go shopping",
+ "jednotka": 5,
  "jednotek": 10,
- "dalsi": "Food, let’s go shopping",
+ "dalsi": "Afterschool activities",
  "slovicek": 686,
  "ukoly": 25,
  "lekce": [
   [
    "2027-01-04",
    "11:30",
-   "Sav"
-  ],
-  [
-   "2027-01-08",
-   "11:00",
    "Sav"
   ],
   [
@@ -79,6 +74,88 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-21",
+   "od": "09:30",
+   "ucitel": "Meg L",
+   "tema": "Magic Academy Quest 1: Ludo’s Birthday – oblíbené jídlo",
+   "cz": "Žákyně se naučila slovíčka o jídle, říkala, co má ráda, a poznala rozdíl mezi počitatelnými a nepočitatelnými podstatnými jmény. Procvičila výrazy pro množství (talíř, sklenice, plátek, miska, šálek) a hrála dialogy. Učitelku nadchl její úsměv, energie a hlavně velmi přesné a pečlivé čtení.",
+   "doporuceni": "Procvičit prefer: I prefer apples to bananas. Dále a / an / some: a banana, an apple, some rice. A množství: a plate of pasta, a glass of water, a slice of bread, a bowl of soup, a cup of tea. Zkus takhle pojmenovat věci doma v kuchyni.",
+   "slova": [
+    [
+     "prefer",
+     "dávat přednost, mít raději"
+    ],
+    [
+     "a plate of",
+     "talíř (něčeho)"
+    ],
+    [
+     "a glass of",
+     "sklenice (něčeho)"
+    ],
+    [
+     "a slice of",
+     "plátek, krajíc (něčeho)"
+    ],
+    [
+     "a bowl of",
+     "miska (něčeho)"
+    ],
+    [
+     "a cup of",
+     "šálek (něčeho)"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "od": "13:00",
+   "ucitel": "Jade B",
+   "tema": "CLIL – Jihoafrická republika, 2. část",
+   "cz": "Žákyně byla zvědavá a s nadšením se zapojovala. Četla o zvířatech Jihoafrické republiky, porovnávala tamní města, povídala o výhledu ze Stolové hory ve 360° pohledu a dozvěděla se zajímavosti o jídle, sportu a místech, která stojí za návštěvu.",
+   "doporuceni": "Pojmenovat jihoafrická zvířata a popsat je. Zopakovat 2. stupeň přídavných jmen a porovnat města celou větou. Zkusit si vzpomenout na zajímavosti o jídle, sportu a místech.",
+   "slova": [
+    [
+     "Table Mountain",
+     "Stolová hora"
+    ],
+    [
+     "place of interest",
+     "zajímavé místo, pamětihodnost"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "od": "11:30",
+   "ucitel": "Margs",
+   "tema": "CLIL – Jihoafrická republika, 1. část",
+   "cz": "Žákyně poznávala Jihoafrickou republiku, odkud učitelka pochází: kde leží, její národní symboly a zvířata. Na dálku navštívili i muzeum v New Yorku. Porovnávala zvířata (slon je větší než lev, gepard je rychlejší než želva). Skvěle si poradila s nečekanými otázkami a svoje nápady říkala jasně a sebejistě.",
+   "doporuceni": "Vybrat dvě zvířata a porovnat je aspoň třemi přídavnými jmény: A giraffe is taller than a zebra. Hrát hádanku: popsat zvíře a nechat ostatní hádat. Vymyslet o zvířeti tři otázky: Where does it live? What does it eat? How does it protect itself?",
+   "slova": [
+    [
+     "national symbol",
+     "národní symbol"
+    ],
+    [
+     "wildlife",
+     "divoká zvířata, příroda"
+    ],
+    [
+     "continent",
+     "světadíl"
+    ],
+    [
+     "habitat",
+     "místo, kde zvíře žije"
+    ],
+    [
+     "characteristics",
+     "vlastnosti, typické znaky"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-17",
    "od": "09:30",
